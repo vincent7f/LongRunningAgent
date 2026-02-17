@@ -1,0 +1,28 @@
+# Application specification (template)
+
+Replace this file or edit it to describe the application you want the long-running agent to build. The initializer agent will read this and create feature_list.json, init.sh, and project structure.
+
+## Example: Simple full-stack web app
+
+Build a minimal full-stack web application with:
+
+- **Frontend**: Single-page UI (e.g. React with Vite or plain HTML/JS), responsive layout.
+- **Backend**: REST API (e.g. Node/Express or Python FastAPI), persistent storage (SQLite or file).
+- **Features**: User can perform the core actions described in the spec (e.g. create/list/update/delete items), with clear UI feedback and basic error handling.
+
+Specify below the exact product (e.g. "Todo list app", "Simple chat", "Claude.ai clone") and technology stack. The initializer will expand this into 200+ end-to-end test cases in feature_list.json.
+
+## Your spec (edit below)
+
+Application name: Simple Todo List
+
+Description: A todo list web app where users can add, list, complete, and delete tasks. Use React + Vite for frontend and Node.js + Express + SQLite for backend. Run frontend on port 5173 and API on port 3000. Styling with Tailwind CSS. No authentication required for the first version.
+
+Core features to cover in feature_list.json:
+- Landing page with title and empty state
+- Add todo (input + button)
+- List todos with complete/delete actions
+- Toggle complete state
+- Persist data across reloads
+- Basic validation and error messages
+- Responsive layout and dark/light theme toggle
