@@ -1,0 +1,4 @@
+# Long-running agent harness - Claude Agent SDK and runtime deps
+# Install with: venv/bin/pip install -r requirements.txt (Unix)
+#              venv\Scripts\pip.exe install -r requirements.txt (Windows)
+claude-agent-sdk>=0.1.0
