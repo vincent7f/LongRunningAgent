@@ -4,6 +4,8 @@ https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agent
 
 Here is the basic requirements:
 
+- Use $ROOT_DIR%/venv/scripts/python as default python, and use its pip module to install any requirements.txt.
+
 - Split the target goal into smaller tasks to be executed.
 
 - Eash task should change 3 files at most. If the task cannot fulfill this, split the task into smaller tasks.
