@@ -1,0 +1,17 @@
+Refer to the following link, create a python projec to create and run long running agents with AI.
+
+https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agents
+
+Here is the basic requirements:
+
+- Split the target goal into smaller tasks to be executed.
+
+- Eash task should change 3 files at most. If the task cannot fulfill this, split the task into smaller tasks.
+
+- Review each task by yourself before implementation.
+
+- Record the tasks design and implementation details to folder docs/tasks/ for each task. Comit each task to Git after implementing them. The commit message must be starting with '[AI]'
+
+- Create .bat in bin/. Use could use the .bat script to create a new project and build the project.
+
+- If there is any questions in understanding the requirements, seeking the answers from internet. Here is the proxy to access google.com: http://localhost:8001.
