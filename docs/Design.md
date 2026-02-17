@@ -12,6 +12,6 @@ Here is the basic requirements:
 
 - Record the tasks design and implementation details to folder docs/tasks/ for each task. Comit each task to Git after implementing them. The commit message must be starting with '[AI]'
 
-- Create .bat in bin/. Use could use the .bat script to create a new project and build the project. Test the .bat file once it's created, ensure no error in running.
+- Create both .bat for Windows and .sh for Linux/MacOS in bin/. Use could use the script to create a new project and build the project. Test the script file once it's created, ensure no error in running.
 
 - If there is any questions in understanding the requirements, seeking the answers from internet. Here is the proxy to access google.com: http://localhost:8001.
