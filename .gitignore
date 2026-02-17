@@ -1,5 +1,6 @@
-# Agent-created project dirs (e.g. test_project, my_agent_project)
+# Agent-created project dirs (e.g. test_project, sample_project)
 test_project/
+sample_project/
 agent_project/
 my_agent_project/
 # Python
